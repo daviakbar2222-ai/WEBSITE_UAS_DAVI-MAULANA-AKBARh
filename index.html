@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="sidebar">
+  <h2>✎</h2>
+  <a href="#">⌂</a>
+  <a href="#">⬡</a>
+  <a href="#">◇</a>
+  <a href="#">🛒</a>
+  <a href="#">▥</a>
+</div>
+
+<main>
+  <header>
+    <div>
+      <h1>Overview</h1>
+      <p>Ringkasan toko alat tulis Anda</p>
+    </div>
+    <input type="search" placeholder="Search products...">
+    <button>＋</button>
+    <button>♧</button>
+    <button class="avatar">A</button>
+  </header>
+
+  <section class="stats">
+    <div class="card">
+      <h2>12</h2>
+      <p>Total Products</p>
+      <small>5 stok aman</small>
+    </div>
+    <div class="card">
+      <h2>388</h2>
+      <p>Total Stock</p>
+      <small>unit tersedia</small>
+    </div>
+    <div class="card">
+      <h2>21</h2>
+      <p>Total Sales</p>
+      <small>15 bulan ini</small>
+    </div>
+    <div class="card">
+      <h2>Rp 3.070.500</h2>
+      <p>Total Revenue</p>
+      <small>Pendapatan bulan ini</small>
+    </div>
+  </section>
+
+  <section class="dashboard">
+    <div class="panel">
+      <h2>Sales Overview</h2>
+      <p>Pendapatan penjualan</p>
+      <button onclick="changeChart('daily')">Harian</button>
+      <button onclick="changeChart('monthly')">Bulanan</button>
+      <canvas id="salesChart"></canvas>
+    </div>
+
+    <div class="panel">
+      <h2>Inventory Overview</h2>
+      <p>Kategori barang</p>
+      <canvas id="categoryChart"></canvas>
+    </div>
+  </section>
+
+  <section class="dashboard">
+    <div class="panel">
+      <h2>Recent Transactions</h2>
+      <table>
+        <tr>
+          <th>ID Barang</th>
+          <th>Barang</th>
+          <th>Qty</th>
+          <th>Total</th>
+          <th>Status</th>
+        </tr>
+        <tr>
+          <td>001</td>
+          <td>Buku Tulis</td>
+          <td>5</td>
+          <td>Rp 25.000</td>
+          <td>Selesai</td>
+        </tr>
+        <tr>
+          <td>002</td>
+          <td>Pulpen</td>
+          <td>10</td>
+          <td>Rp 20.000</td>
+          <td>Selesai</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h2>Low Stock Alert</h2>
+      <p>Pensil 2B - 3 tersisa</p>
+      <p>Kertas A4 - 5 tersisa</p>
+      <p>Penghapus - 4 tersisa</p>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  color: white;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(120deg, #101522, #20234b, #39265d);
+}
+
+.sidebar {
+  position: fixed;
+  width: 75px;
+  top: 20px;
+  bottom: 20px;
+  left: 20px;
+  border-radius: 25px;
+  background: #151d30;
+  text-align: center;
+  padding: 15px;
+}
+
+.sidebar h2 {
+  background: #7657f5;
+  padding: 12px;
+  border-radius: 15px;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  font-size: 25px;
+  padding: 15px 0;
+  text-decoration: none;
+}
+
+main {
+  margin-left: 90px;
+}
+
+header {
+  background: #ffffff20;
+  padding: 20px;
+  border-radius: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  margin: 0 0 8px;
+}
+
+p, small {
+  color: #aeb9d2;
+}
+
+input {
+  padding: 15px;
+  border-radius: 15px;
+  border: 1px solid #ffffff30;
+  background: #ffffff15;
+  color: white;
+}
+
+button {
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: #315b9b;
+  color: white;
+}
+
+.avatar {
+  background: linear-gradient(45deg, orange, deeppink);
+  border-radius: 50%;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.card, .panel {
+  background: #ffffff20;
+  border: 1px solid #ffffff25;
+  border-radius: 25px;
+  padding: 25px;
+  box-shadow: 0 10px 30px #0002;
+}
+
+.card h2 {
+  font-size: 32px;
+}
+
+.card small {
+  color: #24e5ae;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.panel canvas {
+  max-height: 300px;
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 15px 8px;
+  border-bottom: 1px solid #ffffff25;
+}
+
+@media(max-width: 850px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width: 550px) {
+  body {
+    padding: 10px;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  main {
+    margin-left: 0;
+  }
+
+  header {
+    flex-wrap: wrap;
+  }
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .card, .panel {
+    padding: 15px;
+  }
+}
